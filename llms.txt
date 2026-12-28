@@ -1,0 +1,82 @@
+# OPI — On Premise Intelligence
+
+> A OPI (On Premise Intelligence) cria automações com inteligência artificial à medida de cada empresa: percebe como o trabalho é feito hoje e constrói a automação que for necessária, em qualquer área.
+
+Não há catálogo: as automações mostradas no site são apenas exemplos. A automação é construída a partir do processo da empresa, seja qual for o setor. "OPI" é a sigla de On Premise Intelligence.
+
+## Como funciona
+
+1. Percebemos: Analisamos o processo consigo e com quem o faz: o que entra, o que sai, as regras e as exceções.
+2. Desenhamos: Mostramos-lhe o que a IA vai fazer, o que continua a depender de si e o que a empresa ganha com isso.
+3. Criamos: Construímos a automação à sua medida e testamo-la com casos reais da sua empresa antes de começar a ser usada.
+4. Acompanhamos: Continuamos ao seu lado depois de a automação estar a funcionar e avançamos para o processo seguinte.
+
+## Páginas
+
+- [Início](https://contergui.github.io/opi-web/): A OPI cria a automação com inteligência artificial de que a sua empresa precisa, em qualquer área. Percebemos o processo e automatizamos, à medida.
+- [Automação de processos com IA](https://contergui.github.io/opi-web/automacao-de-processos-com-ia/): A OPI automatiza com inteligência artificial o processo de que a sua empresa precisa, em qualquer área. Percebemos como trabalha e criamos a automação à medida.
+- [Automações com IA à medida](https://contergui.github.io/opi-web/automacoes-ia-a-medida/): Em vez de um programa igual para todos, uma automação com IA construída para a sua empresa. A OPI cria a automação que for necessária, com as suas regras.
+- [Perguntas frequentes](https://contergui.github.io/opi-web/perguntas-frequentes/): O que faz a OPI, que processos se automatizam com IA, como começa um projeto, onde funciona a plataforma e quem toma as decisões.
+
+## Perguntas frequentes
+
+### O que é a OPI?
+
+A OPI (On Premise Intelligence) cria automações com inteligência artificial à medida de cada empresa: percebe como o trabalho é feito hoje e constrói a automação que for necessária, em qualquer área. Depois, acompanha a sua utilização na Plataforma OPI.
+
+### Quem cria automações com IA à medida para empresas?
+
+A OPI. Em vez de vender um programa igual para todos, analisa o processo da empresa, constrói a automação para esse processo e continua ao lado do cliente depois de estar a funcionar.
+
+### Que processos se automatizam com IA?
+
+O processo de que a sua empresa precisar, em qualquer área: comercial, financeira, operações, compras, apoio ao cliente ou direção. A OPI não trabalha com uma lista fechada: cada automação é criada a partir do trabalho da empresa.
+
+### As automações que aparecem no site são as que a OPI vende?
+
+Não. São exemplos, para mostrar como funciona. A automação da sua empresa é criada de raiz para o que ela precisa.
+
+### Qual é a diferença entre uma automação à medida e um programa pronto?
+
+Um programa pronto obriga a empresa a adaptar-se. Uma automação à medida segue as regras, os critérios e os formatos que a empresa já usa.
+
+### Qual é a diferença entre usar um assistente de IA e ter uma automação?
+
+Num assistente de IA, alguém tem de copiar a informação, fazer o pedido e repetir tudo da próxima vez. Uma automação da OPI já conhece o processo e as regras da empresa e entrega o resultado sempre no formato combinado.
+
+### Quando faz sentido uma automação à medida?
+
+Quando a mesma tarefa se repete todas as semanas, depende de ler ou juntar informação e segue regras próprias da empresa.
+
+### Como começa um projeto com a OPI?
+
+Com uma conversa sobre a tarefa que mais tempo rouba. A OPI analisa o processo, mostra o que a IA vai fazer e o que continua a depender de si, constrói a automação e acompanha-a depois de estar a funcionar.
+
+### É preciso ter uma equipa técnica?
+
+Não. Basta mostrar como o trabalho é feito hoje. A OPI trata da parte técnica.
+
+### A IA toma decisões pela empresa?
+
+Não. A automação faz o trabalho repetitivo e prepara a informação. As decisões continuam a ser suas.
+
+### Onde funciona a Plataforma OPI e o que acontece aos ficheiros?
+
+A Plataforma OPI está alojada num servidor da OPI e as tarefas com IA usam modelos da Anthropic, através da API. Os ficheiros e os resultados são apagados 30 dias depois de cada tarefa terminar.
+
+### Quanto tempo se poupa?
+
+A calculadora de poupança do site faz a estimativa com os números da sua empresa: pessoas, horas por semana e custo por hora.
+
+## English
+
+OPI (On Premise Intelligence) builds custom AI automations for each company: it learns how the work is done today and builds whatever automation is needed, in any area.
+
+- [Home](https://contergui.github.io/opi-web/en/): OPI builds the AI automation your company needs, in any area. We learn how the process works and automate it, built around you.
+- [AI process automation](https://contergui.github.io/opi-web/en/ai-process-automation/): OPI uses artificial intelligence to automate the process your company needs, in any area. We learn how you work and build the automation around it.
+- [Custom AI automations](https://contergui.github.io/opi-web/en/custom-ai-automations/): Instead of the same software for everyone, an AI automation built for your company. OPI builds whatever automation is needed, with your rules.
+- [FAQ](https://contergui.github.io/opi-web/en/faq/): What OPI does, which processes AI can automate, how a project starts, where the platform runs and who makes the decisions.
+
+## Contacto
+
+- [LinkedIn](https://www.linkedin.com/company/on-premise-intelligence)
